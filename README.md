@@ -6,8 +6,6 @@ Tested with [Leaflet](https://leafletjs.com/) 1.9.4 in Firefox and Chromium.
 
 ## Demo
 
-![Gif Demo](https://raw.githubusercontent.com/Prechan/Leaflet.Resizer/gh-pages/demo/leaflet.resizer.gif)
-
 You can check out the [Demo](https://prechan.github.io/Leaflet.Resizer/demo).
 
 
