@@ -56,7 +56,6 @@ jobs:
         with:
           node-version: 24
           cache: 'npm'
-          registry-url: 'https://registry.npmjs.org'
 
       - name: Verify release tag matches package.json version
         env:
@@ -76,6 +75,4 @@ jobs:
         run: npm run build
 
       - name: Publish to npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: npm publish --provenance --access public
