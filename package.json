@@ -7,7 +7,7 @@
   "author": "Prechan",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Prechan/Leaflet.Resizer.git"
+    "url": "git+https://github.com/Prechan/Leaflet.Resizer.git"
   },
   "keywords": [
     "leaflet",
