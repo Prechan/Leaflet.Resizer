@@ -5,3 +5,4 @@ tests/
 .claude/
 vite.config.js
 .nojekyll
+.github/
